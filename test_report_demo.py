@@ -14,6 +14,6 @@ def test_create_post_returns_201():
     r = requests.post(f"{BASE}/posts", json=data)
     assert r.status_code == 201
     
-def test_delete_post_returns_204():
+def test_delete_post_returns_200():
     r = requests.delete(f"{BASE}/posts/1")
     assert r.status_code == 200
